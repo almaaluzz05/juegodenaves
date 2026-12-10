@@ -14,7 +14,7 @@ Proyecto desarrollado para la materia **Laboratorio de Programación (5° año 3
 * **Materia:** Laboratorio de Programación
 * **Actividad:** Actividad 8 — Introducción a POO (Motor de Juego de Naves)
 * **Estudiante:** Alma Lazarte
-* **Docente:** Mansilla Muñoz York Elías
+* **Docente:** Mansilla Muñoz York Elías.
 
 ---
 
